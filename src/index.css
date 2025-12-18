@@ -1,0 +1,110 @@
+body{
+  background-color: rgb(43, 43, 43);
+}
+.btn{
+  width: 100px;
+  height: 40px;
+  border: none;
+  color: rgb(192, 192, 192);
+  background-color: rgb(43, 43, 43);
+}
+.btn-container{
+  display: flex;
+  margin-top: 60px;
+  width: 400px;
+}
+.children{
+  background-color: rgb(32, 32, 32);
+  color: rgb(192, 192, 192);
+  width: 1000px;
+  border-bottom-left-radius: 10px;
+  border-bottom-right-radius: 10px;
+  padding: 20px;
+  border-top: 2px solid rgb(63, 64, 74);
+}
+.main-container{
+  display: flex;
+  flex-direction: column;
+  margin-left: auto;
+  margin-right: auto;
+  width: 1000px;
+}
+h2{
+  color: rgb(118, 113, 240);
+}
+li{
+  margin-top: 10px;
+}
+.lined-div{
+  display: flex;
+  background-color: rgb(42,43,59);  
+  border-radius: 5px;
+  border-left: 4px solid rgb(118, 113, 240);
+  padding: 5px;
+  align-items: center;
+  column-gap: 10px;
+  margin-top: 10px;
+  padding-left: 15px;
+}
+h4{
+  margin: 0%;
+  color: white;
+}
+.btn-container :hover{
+  border-bottom: 2px solid rgb(118, 113, 240);
+  color: rgb(118, 113, 240);
+}
+.clicked{
+  border-bottom: 2px solid rgb(118, 113, 240);
+  color: rgb(118, 113, 240);
+}
+.column{
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  padding: 25px;
+}
+.cards{
+  background-color: rgb(43, 43, 43);
+  border: 1px solid rgb(63, 64, 74);
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  width: 450px;
+  padding: 15px;
+  height: 150px;
+}
+.service-div{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  column-gap: 20px;
+}
+.form{
+  row-gap: 10px;
+  display: flex;
+  flex-direction: column;
+  padding: 0%;
+  width: 50%;
+  margin-top: 15px;
+}
+input{
+  background-color: rgb(43, 43, 43);
+  height: 30px;
+  width: 100%;
+  padding: 5px;
+  border-radius: 4px;
+  border: 1px solid rgb(63, 64, 74);
+}
+label{
+  color: white;
+}
+.send-btn{
+  background-color: rgb(118, 113, 240);
+  border-radius: 4px;
+  border: none;
+  color: white;
+  width: 100%;
+  height: 35px;
+  margin-top: 10px;
+}
